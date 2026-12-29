@@ -1,0 +1,57 @@
+{
+  "version": "0.2.1",
+  "project": "",
+  "inputs": [
+    {
+      "type": "intent-image|prompt|CAD|reference|requirement",
+      "name": "",
+      "source": "",
+      "scope": "",
+      "observations": []
+    }
+  ],
+  "intent_map": {
+    "function": "",
+    "visual_hierarchy": [],
+    "confirmed_anchors": [],
+    "explicit_requirements": [],
+    "derivable_rules": [
+      {
+        "id": "",
+        "metric": "",
+        "method": "",
+        "reference": "",
+        "value_or_range": null,
+        "status": "candidate"
+      }
+    ],
+    "exceptions": [
+      {
+        "feature": "",
+        "why": "",
+        "decision_needed": ""
+      }
+    ],
+    "unknown_conflicts": [
+      {
+        "question": "",
+        "options": [],
+        "impact": ""
+      }
+    ],
+    "engineering_level": "D3",
+    "acceptance_views": [],
+    "model_sequence": []
+  },
+  "overall_confirmation": {
+    "status": "pending",
+    "date": "",
+    "confirmed_by": "",
+    "scope": ""
+  },
+  "review_loop": {
+    "new_requirements": [],
+    "rule_updates": [],
+    "version": ""
+  }
+}

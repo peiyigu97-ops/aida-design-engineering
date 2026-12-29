@@ -1,0 +1,67 @@
+{
+  "version": "0.2.1",
+  "task": "",
+  "source": {
+    "version_id": "",
+    "units": "mm",
+    "approved_features": [],
+    "source_object_ids": []
+  },
+  "change_scope": {
+    "replace": [],
+    "add": [],
+    "hold": [],
+    "unchanged": []
+  },
+  "design_language": {
+    "feature_family": "",
+    "parameter_ids": [],
+    "measurement": "",
+    "measured_values": [],
+    "exceptions": []
+  },
+  "engineering_level": {
+    "target": "D3",
+    "actual": null,
+    "evidence_tier": "A|B|C|unknown"
+  },
+  "verification": {
+    "cad_readback": {
+      "valid_closed": null,
+      "invalid": null,
+      "evidence": ""
+    },
+    "clearance": {
+      "bbox_pairs": null,
+      "sample_pairs": null,
+      "exact_pairs": null,
+      "positive_pairs": null,
+      "undetermined_pairs": null,
+      "method_limits": ""
+    },
+    "motion": {
+      "range_and_order": "",
+      "tested_vs_untested": ""
+    },
+    "electrical": "unverified",
+    "optical": "unverified",
+    "thermal": "unverified",
+    "manufacturing": "unverified"
+  },
+  "artifacts": {
+    "native_or_candidate": "",
+    "actual_overall": "",
+    "actual_same_angle": "",
+    "actual_detail": "",
+    "source_unchanged_check": "",
+    "handoff": ""
+  },
+  "reasoning_record": {
+    "alternatives": [],
+    "choice": "",
+    "why": "",
+    "actual_cost_or_rework": "",
+    "next": ""
+  },
+  "decision_ledger_delta": []
+}

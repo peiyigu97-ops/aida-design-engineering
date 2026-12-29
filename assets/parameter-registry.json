@@ -1,0 +1,73 @@
+{
+  "schema_version": "0.2.1",
+  "description": "Project-scoped quantitative design tokens; values below are placeholders unless a project has calibrated them.",
+  "tokens": [
+    {
+      "id": "RADIUS.R_OVER_D",
+      "family": "roundover",
+      "dimensionless": true,
+      "formula": "R / D",
+      "status": "candidate",
+      "baseline": null,
+      "target": null,
+      "measurement": "actual fillet radius / local comparable feature dimension",
+      "exceptions": []
+    },
+    {
+      "id": "CURVE.KAPPA_D",
+      "family": "nested-curves",
+      "dimensionless": true,
+      "formula": "kappa * D",
+      "status": "candidate",
+      "baseline": null,
+      "target": null,
+      "measurement": "signed curvature along registered normalized arclength",
+      "exceptions": []
+    },
+    {
+      "id": "CURVE.DKAPPA_DS_D2",
+      "family": "nested-curves",
+      "dimensionless": true,
+      "formula": "D^2 * d(kappa)/ds",
+      "status": "candidate",
+      "baseline": null,
+      "target": null,
+      "measurement": "curvature variation along the actual curve in mm",
+      "exceptions": []
+    },
+    {
+      "id": "GAP.NORMALIZED",
+      "family": "spacing",
+      "dimensionless": true,
+      "formula": "g(s) / D(s)",
+      "status": "candidate",
+      "baseline": null,
+      "target": null,
+      "measurement": "corresponding local normal gap",
+      "exceptions": []
+    },
+    {
+      "id": "PATTERN.PITCH_D",
+      "family": "texture",
+      "dimensionless": true,
+      "formula": "pitch / D",
+      "status": "candidate",
+      "baseline": null,
+      "target": null,
+      "measurement": "local true spacing along feature flow",
+      "exceptions": []
+    }
+  ],
+  "change_record": {
+    "project": "",
+    "user_requirement": "",
+    "date": "",
+    "before": null,
+    "after": null,
+    "evidence": "",
+    "scope": "",
+    "validation": "",
+    "exceptions": [],
+    "version": ""
+  }
+}

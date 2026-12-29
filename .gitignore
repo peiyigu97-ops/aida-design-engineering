@@ -1,0 +1,10 @@
+*.3dm
+*.step
+*.stp
+*.prt
+*.blend
+*.zip
+.env*
+private/
+project-private/
+__pycache__/
