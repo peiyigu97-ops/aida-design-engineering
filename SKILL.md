@@ -5,7 +5,7 @@ metadata:
   short-description: Design intent compiler and model-render-feedback workflow
 ---
 
-# Aida Design Engineering · v0.2.1
+# Aida Design Engineering · v0.2.2
 
 This is a progressively learned design workflow, not one fixed aesthetics preset. Human design judgment becomes explicit geometry, constraints, functional granularity and evidence. Render feedback is the next input to modeling.
 
@@ -27,3 +27,6 @@ For every modeling/rendering batch, record skill version, relevant rule IDs, act
 
 ## First gate: design intent intake (v0.2.1)
 At project kickoff or a major design direction change, follow [design intent intake](references/intake.md) and use assets/intent-brief.json. Parse images/prompt/source materials before asking questions; classify explicit and derivable rules, flexible exceptions, and unknown/conflicting requirements. Confirm the overall intent/quantitative brief and exceptions with the designer **before committed modeling**. Within already-confirmed scope, proceed with small reversible modeling iterations without unnecessary repeated authorization. Incorporate later review feedback as versioned rules.
+
+## Fixed quality floor (v0.2.2)
+Across every project, maintain an ultra-high detail standard: target D3-level functional decomposition and actual CAD geometry for relevant components and interfaces, including real subcomponents, intentionally designed edge transitions, meaningful texture and assembly. D0–D2 can be used for honestly marked early-stage or unsupported candidates, not passed off as finished. Inspect diagnostic renders at native resolution and pixel scale, compare the rendered features against actual geometry/materials, and correct discrepancies before acceptance. Pixel-level visual inspection is not a numerical tolerance, fabrication capability, or proof of physical function. Form, curve family, proportions, offsets, texture parameters and other visual/engineering quantities remain project-scoped and configurable; never invent unsupported subcomponents or precision simply to satisfy a detail target.

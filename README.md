@@ -9,6 +9,7 @@ AI modeling tools do not automatically know how a designer sees a product. This 
 - **Expandable design tokens:** roundover ratios, nested-curve curvature/variation, contour offset and spacing, texture rhythm, or other project-specific quantities.
 - **Render-driven modeling:** use light, highlight flow, silhouettes, material and sections to diagnose model geometry, then refine verified CAD.
 - **Engineering granularity:** D0–D4, from marked placeholder to physical testing; distinguish engineering candidates from production proof.
+- **Fixed detail quality:** target D3-level real functional subcomponents, edge/texture and assembly detail; inspect native-resolution renders at pixel scale against actual CAD/materials. Keep project form, curves, ratios and visual parameters flexible. Pixel inspection is not manufacturing precision or a substitute for measured engineering evidence.
 - **Evolving workflow:** translate user feedback, version new requirements, preserve evidence and compare actual variants.
 
 ```text
@@ -38,7 +39,7 @@ Instead of asking for a "more elegant curve", define the relevant source contour
 - references/: quantitative design, render feedback, engineering checks and continuous iteration
 - assets/: editable parameter registry and review record
 
-Version 0.2.1. General public release; project-specific CAD, measurements, confidential design references, personal research and private file paths are not in this repository. This is a design workflow, not a guarantee of manufacturing validation.
+Version 0.2.2. General public release; project-specific CAD, measurements, confidential design references, personal research and private file paths are not in this repository. This is a design workflow, not a guarantee of manufacturing validation.
 
 ## 中文
 面向工业设计的可成长工作流：把审美判断转译为可量化、可测量、可验证的设计规范。圆角只是起点；曲率、嵌套、间距、视觉节奏都可平行成为模块。渲染不是收尾，而是发现问题并反推真实模型精度的一环。每次新的量化要求与验收反馈，都经过登记、试验、确认和版本化更新。
