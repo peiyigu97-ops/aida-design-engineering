@@ -24,6 +24,8 @@ Design images + prompt + source
   → update parameter registry and skill version ↺
 ```
 
+The [stage-gated workflow](references/workflow.md) identifies the inputs, required outputs and confirmation gate for every stage, plus iteration routes. A major design direction change returns to intake; routine agreed corrections do not require repeated approval.
+
 ## Use with Codex / Claude Code
 Install the skill folder in your own agent's supported skill directory. For Codex, clone into your personal skills directory (when using its default location):
 ```bash
@@ -39,7 +41,7 @@ Instead of asking for a "more elegant curve", define the relevant source contour
 - references/: quantitative design, render feedback, engineering checks and continuous iteration
 - assets/: editable parameter registry and review record
 
-Version 0.2.2. General public release; project-specific CAD, measurements, confidential design references, personal research and private file paths are not in this repository. This is a design workflow, not a guarantee of manufacturing validation.
+Version 0.2.3. General public release; project-specific CAD, measurements, confidential design references, personal research and private file paths are not in this repository. This is a design workflow, not a guarantee of manufacturing validation.
 
 ## 中文
 面向工业设计的可成长工作流：把审美判断转译为可量化、可测量、可验证的设计规范。圆角只是起点；曲率、嵌套、间距、视觉节奏都可平行成为模块。渲染不是收尾，而是发现问题并反推真实模型精度的一环。每次新的量化要求与验收反馈，都经过登记、试验、确认和版本化更新。
