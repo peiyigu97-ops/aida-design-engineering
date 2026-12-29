@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 440" width="1240" height="440" role="img" aria-labelledby="title desc">
+<title id="title">Aida Design Engineering</title><desc id="desc">Design intent compiler transforming intent into actual geometry and verifiable evidence. Schematic nested-contour motif, not project CAD.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8a9b92" stroke-opacity=".10" stroke-width="1"/></pattern><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 1L6 4 0 7" fill="none" stroke="#477967" stroke-width="1.2"/></marker></defs><rect width="1240" height="440" rx="24" fill="#142b2b"/><path d="M24 24V416 M48 24V416 M72 24V416 M96 24V416 M120 24V416 M144 24V416 M168 24V416 M192 24V416 M216 24V416 M240 24V416 M264 24V416 M288 24V416 M312 24V416 M336 24V416 M360 24V416 M384 24V416 M408 24V416 M432 24V416 M456 24V416 M480 24V416 M504 24V416 M528 24V416 M552 24V416 M576 24V416 M600 24V416 M624 24V416 M648 24V416 M672 24V416 M696 24V416 M720 24V416 M744 24V416 M768 24V416 M792 24V416 M816 24V416 M840 24V416 M864 24V416 M888 24V416 M912 24V416 M936 24V416 M960 24V416 M984 24V416 M1008 24V416 M1032 24V416 M1056 24V416 M1080 24V416 M1104 24V416 M1128 24V416 M1152 24V416 M1176 24V416 M1200 24V416 M1224 24V416 M24 24H1216 M24 48H1216 M24 72H1216 M24 96H1216 M24 120H1216 M24 144H1216 M24 168H1216 M24 192H1216 M24 216H1216 M24 240H1216 M24 264H1216 M24 288H1216 M24 312H1216 M24 336H1216 M24 360H1216 M24 384H1216 M24 408H1216 M24 432H1216" stroke="#899c90" stroke-width="1" stroke-opacity=".12" fill="none"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="52" y="52" fill="#b8d59c" font-size="14" font-weight="700" letter-spacing="3">AIDA / DESIGN ENGINEERING</text>
+<text x="50" y="127" font-size="56" font-weight="700" fill="#f5f4e9">DESIGN INTENT</text>
+<text x="50" y="193" font-size="56" font-weight="700" fill="#f5f4e9">COMPILER.</text>
+<path d="M52 218h554" stroke="#607672" stroke-width="1"/>
+<text x="52" y="253" font-size="21" fill="#d0e0d5">Quantify the design. Build the actual geometry.</text>
+<text x="52" y="282" font-size="21" fill="#d0e0d5">Render, measure, review and improve.</text>
+<rect x="52" y="317" width="225" height="42" rx="21" fill="#b8d59c"/><text text-anchor="middle" x="164" y="343" font-size="14" font-weight="700" fill="#142b2b">FIXED QUALITY FLOOR</text>
+<rect x="289" y="317" width="257" height="42" rx="21" fill="none" stroke="#87a59a"/><text text-anchor="middle" x="417" y="343" font-size="14" font-weight="700" fill="#dce8dc">FLEXIBLE PROJECT TOKENS</text>
+<text x="52" y="401" font-size="13" letter-spacing="1.5" fill="#a4beb3">AGENT SKILL · V0.2.3 · CODEX / CLAUDE CODE</text>
+<path d="M692 48v347" stroke="#546f67" stroke-width="1"/>
+<path d="M747 233c0-103 43-155 152-155 87 0 187 40 251 98l-23 81c-89 72-166 108-266 108-70 0-114-56-114-132Z" fill="#1b3835" stroke="#93b39f" stroke-width="2"/>
+<path d="M772 228c0-82 39-125 129-125 71 0 164 39 219 79l-18 65c-67 55-145 90-235 90-61 0-95-43-95-109Z" fill="none" stroke="#709d86" stroke-width="2"/>
+<path d="M801 224c0-60 34-94 103-94 67 0 128 27 186 63l-13 43c-66 51-132 70-205 70-47 0-71-32-71-82Z" fill="none" stroke="#aec7a2" stroke-width="2"/>
+<path d="M826 221c0-41 28-65 81-65 39 0 106 21 146 47l-8 21c-48 37-116 58-167 58-34 0-52-21-52-61Z" fill="none" stroke="#d2e2af" stroke-width="1.8" stroke-dasharray="5 7"/>
+<path d="M747 232H1156M899 66V374" stroke="#8ca99b" stroke-width="1" stroke-dasharray="6 9"/>
+<path d="M771 228l-25 0m0-7v14m25-14v14" stroke="#d8ecac" stroke-width="2"/>
+<text x="735" y="209" font-size="19" fill="#d8ecac">g(s)</text>
+<circle cx="904" cy="130" r="5" fill="#b8d59c"/><path d="M904 130l43-46h167" stroke="#b8d59c" stroke-width="1.5" fill="none"/>
+<text x="1113" y="76" text-anchor="end" font-size="13" letter-spacing="1" fill="#b8d59c">CURVATURE</text>
+<circle cx="1090" cy="193" r="5" fill="#b8d59c"/><path d="M1090 193l51 0v111" stroke="#b8d59c" stroke-width="1.5" fill="none"/><text x="1142" y="324" text-anchor="end" font-size="13" letter-spacing="1" fill="#b8d59c">TRANSITIONS</text>
+<text x="740" y="399" font-size="12" letter-spacing=".6" fill="#a4beb3">SCHEMATIC CONTOUR STUDY / NOT PRODUCT CAD</text></g>
+</svg>
